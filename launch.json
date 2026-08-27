@@ -1,0 +1,18 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "CHAY TEST GBA (F5)",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "C:/mgba/mGBA.exe", 
+            "args": ["${workspaceFolder}/gda_obby_maker.gba"],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}",
+            "environment": [],
+            "externalConsole": false,
+            "MIMode": "gdb",
+            "preLaunchTask": "Đúc file ROM GBA"
+        }
+    ]
+}
